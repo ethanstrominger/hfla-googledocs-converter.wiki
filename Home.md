@@ -2,6 +2,7 @@
 * Reviewed 10 npmjs packages identified using search term "googledocs markdown".  Other searches did not yield as many results.
 * One clear winner: https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a fork of https://github.com/cedricdelpoux/gatsby-source-google-docsP
 * 60 results when search GitHub.  Reviewed 32 written in JavaScript.  None met the requirements satisfied by gatsby-source-gdocs2md and most had very minimal readme.
+* Based on this, archived repository used up to that point and started with new repository.  Investigating whether to use separate repository or make part of HfLA - leaning towards making part of HfLA website.
 
 ## googledocs markdown package info
 
@@ -30,3 +31,7 @@ LICENSE.md summarizes the MIT license instead of showing actual license.
 
 MIT License
 A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
+
+### Questions
+- Google Drive for all guides?
+- What will guides list look like?
