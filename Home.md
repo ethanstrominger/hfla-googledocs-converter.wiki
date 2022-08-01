@@ -1,6 +1,7 @@
 ## Status update for Aug 1 HfLA Guides Team Meeting:
 * Reviewed 10 npmjs packages identified using search term "googledocs markdown".  Other searches did not yield as many results.
-* One clear winner: https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a fork of https://github.com/cedricdelpoux/gatsby-source-google-docs
+* One clear winner: https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a fork of https://github.com/cedricdelpoux/gatsby-source-google-docsP
+* 60 results when search GitHub.  Reviewed 32 written in JavaScript.  None met the requirements satisfied by gatsby-source-gdocs2md and most had very minimal readme.
 
 ## googledocs markdown package info
 
@@ -19,6 +20,7 @@ Using https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a f
   * converts all Google Documents from a specified Google Directory and its subdirectory to a specified local directory
 * bonus points
   * automates granting of privileges to Google Cloud Project (GCP) and creation of token file
+  * thorough README
 
 ### License
 
