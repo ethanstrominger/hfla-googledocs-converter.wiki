@@ -1,0 +1,26 @@
+## Status update for Aug 1 HfLA Guides Team Meeting:
+* Reviewed 10 npmjs packages identified using search term "googledocs markdown".  Other searches did not yield as many results.
+* One clear winner: https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a fork of https://github.com/cedricdelpoux/gatsby-source-google-docs
+
+## googledocs markdown package info
+
+### General Info
+Using https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a fork of https://github.com/cedricdelpoux/gatsby-source-google-docs  
+* status of package maintenance
+  * original repository is maintained
+  * fork and package are not maintained - working with owner of original repository
+* satisfies main requirements
+  * converts individual Google Document to markdown
+  * supports all Google Docs elements listed in initial requirements (bullets, images, tables, etc)
+  * converts all Google Documents from a specified Google Directory and its subdirectory to a specified local directory
+* bonus points
+  * automates granting of privileges to Google Cloud Project (GCP) and creation of token file
+
+### License
+
+https://github.com/cedricdelpoux/gatsby-source-google-docs/blob/master/LICENCE.md
+
+LICENSE.md summarizes the MIT license instead of showing actual license.
+
+MIT License
+A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
