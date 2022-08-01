@@ -9,6 +9,10 @@ Using https://www.npmjs.com/package/gatsby-source-gdocs2md which is based on a f
 * status of package maintenance
   * original repository is maintained
   * fork and package are not maintained - working with owner of original repository
+  * fork was created in Mar, 2021
+    * bulk of work was done Oct 2020 to Mar 2021
+    * lots of updates done since then
+  * owner got back to me within a day after logging some documentation issues
 * satisfies main requirements
   * converts individual Google Document to markdown
   * supports all Google Docs elements listed in initial requirements (bullets, images, tables, etc)
